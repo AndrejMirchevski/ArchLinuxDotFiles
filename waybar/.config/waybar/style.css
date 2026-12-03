@@ -1,0 +1,22 @@
+@import 'colors/macha.css';
+
+
+
+*{
+  border: none;
+  border-radius: 10px;
+  
+  font-family: "JetBrainsMono Nerd Font propo", 
+               "Font Awesome 6 Free",
+               "Font Awesome 6 Brands",
+               "Noto Color Emoji",
+               sans-serif;
+  font-size: 15px;
+  
+  min-height: 0;
+
+
+  padding: 1;
+  margin: 1;
+  
+}

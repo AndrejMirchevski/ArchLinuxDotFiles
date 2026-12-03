@@ -1,0 +1,31 @@
+# Never commit secrets / private data
+.config/gh/
+**/.config/gh/
+.ssh/
+**/.ssh/
+.gnupg/
+**/.gnupg/
+
+# Browsers
+.mozilla/
+**/.config/mozilla/
+**/.config/chromium/
+**/.config/google-chrome/
+**/.config/BraveSoftware/
+**/.config/vivaldi/
+**/.librewolf/
+**/.config/librewolf/
+
+# Discord / Spotify
+**/.config/discord/
+**/.config/vesktop/
+**/.config/spotify/
+**/.cache/spotify/
+
+# oh-my-zsh is installed separately (see README)
+.oh-my-zsh/
+
+# Misc
+.zsh_history
+.zcompdump*
+*.swp
